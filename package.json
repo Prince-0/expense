@@ -1,0 +1,21 @@
+{
+  "name": "fullstack2expensetracker",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "file": "^0.2.2",
+    "nodemon": "^3.1.11",
+    "path": "^0.12.7",
+    "sequelize": "^6.37.7"
+  }
+}
